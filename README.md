@@ -1,41 +1,15 @@
-<p align="center">
-  <img width="100%" alt="Umesh Teja · Backend engineering and search systems" src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:101827,55:173047,100:164E50&amp;height=180&amp;text=Umesh%20Teja&amp;fontSize=54&amp;fontColor=F0FDFA&amp;fontAlign=50&amp;fontAlignY=45&amp;desc=BACKEND%20ENGINEERING%20%20%2F%20%20SEARCH%20SYSTEMS&amp;descSize=14&amp;descAlignY=70" />
+<h1 align="center">Hi 👋, I'm Umesh Teja</h1>
+<h3 align="center">A software developer passionate about building meaningful solutions.</h3>
+
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=umeshteja16" alt="umeshteja16" /></a> </p>
+
+- 🔭 I’m currently working on [Project Akasha](https://github.com/umeshteja16/project-akasha)
+
+- 🌱 I’m currently learning **Rust**
+
+<h3 align="left">Connect with me:</h3>
+<p align="left">
 </p>
-<p align="center">
-  <a href="https://github.com/umeshteja16/project-akasha"><b>Explore AKASHA ↗</b></a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/umeshteja16?tab=repositories">All repositories</a>
-</p>
-`$ whoami`
-I'm Umesh, a full-stack developer who likes working on what happens between a request and its response. On AKASHA, that means figuring out which passage in a pile of documents actually answers a question.
-	
-Building	VetlyHire, a managed recruitment platform, as a freelance engineer at Vishaan Innovations
-Learning	Rust, with an interest in systems programming and performance
-Background	B.Tech in Computer Science and Engineering (Data Science) · VNR VJIET, Hyderabad
-Problem solving	300+ data structures and algorithms problems solved
-AKASHA ↗
-> *“I know I saved it somewhere, but where?”*
-I built AKASHA so I could ask a question about my own files and jump from the answer to the passage it came from. It pairs local-first document search with a Gemini chat that cites its sources.
-```mermaid
-flowchart TD
-    Q(["Your question"]) --> K["Keyword search"]
-    Q --> V["Vector search"]
-    K --> F["Reciprocal rank fusion"]
-    V --> F
-    F --> R["Cross-encoder reranking"]
-    R --> A(["Answer with citations"])
-    classDef endpoint fill:#164e50,stroke:#5eead4,color:#f0fdfa
-    class Q,A endpoint
-```
-Behind the search. BullMQ workers extract text from uploads and use Tesseract OCR for scans. PostgreSQL full-text search finds exact terms, while pgvector finds passages with similar meaning. Rank fusion combines the two result lists, and a cross-encoder scores the strongest candidates against the original question.
-Tools I work with
-Area	Stack
-Languages	TypeScript · Python
-Web & APIs	React · Angular · Node.js · Fastify · Express · FastAPI
-Data & workers	PostgreSQL · pgvector · MongoDB · Redis · BullMQ
-ML & infrastructure	PyTorch · Hugging Face · Gemini API · Docker
-<details>
-  <summary><b>GitHub activity</b></summary>
-  <br />
-  <img width="460" alt="GitHub activity for umeshteja16" src="https://github-readme-stats.vercel.app/api?username=umeshteja16&amp;show_icons=true&amp;hide_border=true&amp;bg_color=101827&amp;title_color=5EEAD4&amp;icon_color=5EEAD4&amp;text_color=F0FDFA" />
-</details>
+
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://www.rust-lang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-plain.svg" alt="rust" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
