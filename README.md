@@ -100,10 +100,3 @@ A local-first knowledge retrieval system designed for efficient document indexin
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=umeshteja16&theme=dark&hide_border=true&layout=compact" alt="Most Used Languages" />
 </p>
 
-## GitHub Trophies
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=umeshteja16&theme=onedark&no-frame=true&no-bg=true&margin-w=10" alt="GitHub Trophies" />
-  </a>
-</p>
